@@ -309,7 +309,86 @@ header {
         font-size: 0.9em;
     }
 
+    .main {
+        min-height: 100svh;
+        background-image: linear-gradient(90deg,
+            rgba(0, 0, 0, 0.90) 0%,
+            rgba(0, 0, 0, 0.72) 45%,
+            rgba(0, 0, 0, 0.22) 75%,
+            rgba(0, 0, 0, 0.05) 100%),
+            url('background-img.jpeg');
+        background-size: cover;
+        background-position: 57% center;
+    }
+
+    .main h2 {
+        margin-top: 0;
+        padding: 20px 0 0;
+        font-size: 1.6em;
+    }
+
+    .main h2 span {
+        font-size: 1.8em;
+    }
+
+    .main-btn {
+        padding: 0.8em 1.2em;
+        font-size: 1em;
+        white-space: nowrap;
+    }
+
+    .tittle {
+        margin-bottom: 40px;
+        font-size: 1.9em;
+    }
+
+    .card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .project-card {
+        width: 100%;
+        margin: 12px 0;
+    }
+
     .skill-item {
         width: 130px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 14px;
+        text-align: center;
+    }
+
+    .footer .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .footer .social-icons a {
+        margin: 0;
+        padding-right: 0;
+    }
+}
+
+/* ========== Touch screens ========== */
+@media (hover: none) {
+    .card:hover,
+    .project-card:hover,
+    .skill-item:hover,
+    .main-btn:hover,
+    .social-icons a:hover {
+        transform: none;
+    }
+
+    .project-card:hover {
+        box-shadow: none;
+    }
+
+    .more-details:hover {
+        scale: 1;
     }
 }
